@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Portable tools
+git/
+gh-cli/
+node-v22.14.0-win-x64/
+
+# Archives
+*.zip
+
+# Blueforge internal
+.blueforge/
+
+# Test coverage
+coverage/
